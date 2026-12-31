@@ -1,0 +1,1 @@
+{ "name": "Home", "short_name": "Home", "display": "standalone", "background_color": "#8cc8f4", "theme_color": "#8cc8f4", "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }] }

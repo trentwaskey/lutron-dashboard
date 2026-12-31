@@ -1,0 +1,14 @@
+[project]
+name = "lutron-dashboard"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = ["fastapi>=0.170", "uvicorn>=0.58", "websockets>=13", "httpx>=0.29", "pylutron-caseta>=0.30.1", "soco>=0.33", "redis>=6"]
+
+[dependency-groups]
+dev = ["pytest>=8", "fakeredis[lua]>=2.30"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

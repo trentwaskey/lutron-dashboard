@@ -1,0 +1,13 @@
+# Your house: floor plan, addresses, Lutron certificates, keys, backups
+data/
+.env*
+!.env.example
+
+.venv/
+node_modules/
+web/dist/
+__pycache__/
+.pytest_cache/
+*.tsbuildinfo
+.vercel
+.DS_Store

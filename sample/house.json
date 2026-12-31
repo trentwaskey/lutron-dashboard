@@ -1,0 +1,130 @@
+{
+ "name": "Home",
+ "building": "Sample house",
+ "city": "Miami",
+ "lat": 25.76,
+ "lon": -80.19,
+ "timezone": "America/New_York",
+ "lutron_host": "Lutron-XXXXXXXX.local",
+ "tahoma_pin": "0000-0000-0000",
+ "keypad_order": [
+  "entry"
+ ],
+ "skip_areas": [
+  "Equipment Room"
+ ],
+ "rooms": [
+  {
+   "id": "living",
+   "name": "Great room",
+   "aliases": [
+    "great room",
+    "living",
+    "dining"
+   ]
+  },
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "aliases": [
+    "kitchen"
+   ]
+  },
+  {
+   "id": "entry",
+   "name": "Foyer",
+   "aliases": [
+    "foyer",
+    "entry"
+   ]
+  },
+  {
+   "id": "terrace",
+   "name": "Terrace",
+   "aliases": [
+    "terrace"
+   ]
+  },
+  {
+   "id": "office",
+   "name": "Guest bedroom",
+   "aliases": [
+    "guest bedroom",
+    "office"
+   ]
+  },
+  {
+   "id": "guest-bath",
+   "name": "Guest bath",
+   "aliases": [
+    "guest bath"
+   ]
+  },
+  {
+   "id": "bedroom",
+   "name": "Primary bedroom",
+   "aliases": [
+    "primary bedroom"
+   ]
+  },
+  {
+   "id": "closet",
+   "name": "Closet",
+   "aliases": [
+    "primary wic",
+    "closet"
+   ]
+  },
+  {
+   "id": "bath",
+   "name": "Primary bath",
+   "aliases": [
+    "primary bath"
+   ]
+  }
+ ],
+ "shades": [
+  {
+   "id": "living-1",
+   "name": "Living Room 1",
+   "rts": "10000001",
+   "open": 100
+  },
+  {
+   "id": "living-2",
+   "name": "Living Room 2",
+   "rts": "10000002",
+   "open": 100
+  },
+  {
+   "id": "living-3",
+   "name": "Living Room 3",
+   "rts": "10000003",
+   "open": 100
+  },
+  {
+   "id": "kitchen-1",
+   "name": "Kitchen 1",
+   "rts": "10000004",
+   "open": 100
+  },
+  {
+   "id": "kitchen-2",
+   "name": "Kitchen 2",
+   "rts": "10000005",
+   "open": 100
+  },
+  {
+   "id": "guest",
+   "name": "Guest Room",
+   "rts": "10000006",
+   "open": 100
+  },
+  {
+   "id": "bedroom",
+   "name": "Primary Bedroom",
+   "rts": "10000007",
+   "open": 100
+  }
+ ]
+}

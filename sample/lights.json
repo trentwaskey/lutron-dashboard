@@ -1,0 +1,433 @@
+{
+ "rooms": {
+  "living": [
+   {
+    "id": "101",
+    "name": "Pendants",
+    "dimmable": true
+   },
+   {
+    "id": "102",
+    "name": "Floor Lamp",
+    "dimmable": true
+   },
+   {
+    "id": "103",
+    "name": "Lamp",
+    "dimmable": true
+   },
+   {
+    "id": "104",
+    "name": "Picture Light",
+    "dimmable": true
+   },
+   {
+    "id": "105",
+    "name": "Linear 1",
+    "dimmable": true
+   },
+   {
+    "id": "106",
+    "name": "Linear 2",
+    "dimmable": true
+   },
+   {
+    "id": "107",
+    "name": "Linear 3",
+    "dimmable": true
+   },
+   {
+    "id": "108",
+    "name": "Linear 4",
+    "dimmable": true
+   }
+  ],
+  "kitchen": [
+   {
+    "id": "109",
+    "name": "Downlights",
+    "dimmable": true
+   },
+   {
+    "id": "110",
+    "name": "Sconces",
+    "dimmable": true
+   },
+   {
+    "id": "111",
+    "name": "Range Hood",
+    "dimmable": false
+   },
+   {
+    "id": "112",
+    "name": "Linear Shelf",
+    "dimmable": true
+   },
+   {
+    "id": "113",
+    "name": "Linear Counter",
+    "dimmable": true
+   },
+   {
+    "id": "114",
+    "name": "Linear Island",
+    "dimmable": true
+   }
+  ],
+  "office": [
+   {
+    "id": "115",
+    "name": "Pendant",
+    "dimmable": true
+   },
+   {
+    "id": "116",
+    "name": "Sconces",
+    "dimmable": true
+   }
+  ],
+  "guest-bath": [
+   {
+    "id": "117",
+    "name": "Sconces",
+    "dimmable": true
+   },
+   {
+    "id": "118",
+    "name": "Fan",
+    "dimmable": false
+   },
+   {
+    "id": "119",
+    "name": "Downlights",
+    "dimmable": true
+   },
+   {
+    "id": "120",
+    "name": "Vanity Linear",
+    "dimmable": true
+   }
+  ],
+  "entry": [
+   {
+    "id": "121",
+    "name": "Downlight",
+    "dimmable": true
+   }
+  ],
+  "bath": [
+   {
+    "id": "122",
+    "name": "Mirror",
+    "dimmable": false
+   },
+   {
+    "id": "123",
+    "name": "Cans",
+    "dimmable": true
+   },
+   {
+    "id": "124",
+    "name": "Fan",
+    "dimmable": false
+   },
+   {
+    "id": "125",
+    "name": "Shower",
+    "dimmable": true
+   },
+   {
+    "id": "126",
+    "name": "Vanity Sconces",
+    "dimmable": true
+   },
+   {
+    "id": "127",
+    "name": "Vanity Linear",
+    "dimmable": true
+   }
+  ],
+  "closet": [
+   {
+    "id": "128",
+    "name": "Cans",
+    "dimmable": true
+   }
+  ],
+  "bedroom": [
+   {
+    "id": "129",
+    "name": "Pendant",
+    "dimmable": true
+   },
+   {
+    "id": "130",
+    "name": "Sconces",
+    "dimmable": true
+   },
+   {
+    "id": "131",
+    "name": "Downlights",
+    "dimmable": true
+   }
+  ],
+  "terrace": [
+   {
+    "id": "132",
+    "name": "String Lights",
+    "dimmable": false
+   }
+  ]
+ },
+ "keypads": {
+  "Foyer": [
+   {
+    "name": "Foyer",
+    "toggle": true,
+    "loads": {
+     "121": 100
+    }
+   },
+   {
+    "name": "Arrival",
+    "toggle": false,
+    "loads": {
+     "109": 30,
+     "110": 50,
+     "101": 30,
+     "112": 30,
+     "113": 30,
+     "114": 30
+    }
+   },
+   {
+    "name": "Night",
+    "toggle": false,
+    "loads": {
+     "121": 0,
+     "128": 0,
+     "110": 25,
+     "109": 0,
+     "103": 0,
+     "101": 0,
+     "104": 0,
+     "102": 0,
+     "115": 0,
+     "116": 0,
+     "117": 0,
+     "119": 0,
+     "129": 0,
+     "130": 0,
+     "131": 0,
+     "123": 0,
+     "125": 0,
+     "126": 0,
+     "111": 0,
+     "118": 0,
+     "122": 0,
+     "124": 0,
+     "112": 30,
+     "113": 30,
+     "114": 30,
+     "105": 0,
+     "106": 0,
+     "107": 0,
+     "108": 0,
+     "120": 30,
+     "127": 0
+    }
+   },
+   {
+    "name": "All Off",
+    "toggle": false,
+    "loads": {
+     "121": 0,
+     "128": 0,
+     "110": 0,
+     "109": 0,
+     "103": 0,
+     "101": 0,
+     "104": 0,
+     "102": 0,
+     "115": 0,
+     "116": 0,
+     "117": 0,
+     "119": 0,
+     "129": 0,
+     "130": 0,
+     "131": 0,
+     "123": 0,
+     "125": 0,
+     "126": 0,
+     "111": 0,
+     "132": 0,
+     "118": 0,
+     "122": 0,
+     "124": 0,
+     "112": 0,
+     "113": 0,
+     "114": 0,
+     "105": 0,
+     "106": 0,
+     "107": 0,
+     "108": 0,
+     "120": 0,
+     "127": 0
+    }
+   }
+  ],
+  "Kitchen": [
+   {
+    "name": "Bright",
+    "toggle": false,
+    "loads": {
+     "110": 100,
+     "109": 100,
+     "101": 100,
+     "112": 100,
+     "114": 100,
+     "113": 100
+    }
+   },
+   {
+    "name": "Entertain",
+    "toggle": false,
+    "loads": {
+     "121": 30,
+     "109": 30,
+     "110": 50,
+     "101": 30,
+     "102": 50,
+     "117": 50,
+     "119": 30,
+     "132": 100,
+     "112": 30,
+     "113": 30,
+     "114": 30,
+     "105": 30,
+     "106": 30,
+     "107": 30,
+     "108": 30,
+     "120": 30
+    }
+   },
+   {
+    "name": "Night",
+    "toggle": false,
+    "loads": {
+     "121": 0,
+     "109": 0,
+     "110": 25,
+     "104": 0,
+     "103": 0,
+     "102": 0,
+     "101": 0,
+     "111": 0,
+     "112": 30,
+     "114": 30,
+     "113": 30,
+     "108": 0,
+     "107": 0,
+     "106": 0,
+     "105": 0
+    }
+   },
+   {
+    "name": "Off",
+    "toggle": false,
+    "loads": {
+     "121": 0,
+     "110": 0,
+     "109": 0,
+     "101": 0,
+     "104": 0,
+     "103": 0,
+     "102": 0,
+     "111": 0,
+     "132": 0,
+     "112": 0,
+     "113": 0,
+     "114": 0,
+     "108": 0,
+     "107": 0,
+     "106": 0,
+     "105": 0
+    }
+   }
+  ],
+  "Guest Bedroom": [
+   {
+    "name": "Bright",
+    "toggle": false,
+    "loads": {
+     "115": 100,
+     "116": 100
+    }
+   },
+   {
+    "name": "Relax",
+    "toggle": true,
+    "loads": {
+     "115": 30,
+     "116": 70
+    }
+   },
+   {
+    "name": "Night",
+    "toggle": false,
+    "loads": {
+     "115": 0,
+     "116": 0,
+     "120": 10
+    }
+   },
+   {
+    "name": "Off",
+    "toggle": false,
+    "loads": {
+     "115": 0,
+     "116": 0
+    }
+   }
+  ],
+  "Guest Bathroom": [
+   {
+    "name": "Bright",
+    "toggle": false,
+    "loads": {
+     "117": 100,
+     "119": 100,
+     "120": 100
+    }
+   },
+   {
+    "name": "Mood",
+    "toggle": false,
+    "loads": {
+     "119": 30,
+     "117": 50,
+     "120": 30
+    }
+   },
+   {
+    "name": "Night",
+    "toggle": false,
+    "loads": {
+     "119": 0,
+     "117": 0,
+     "120": 10
+    }
+   },
+   {
+    "name": "Off",
+    "toggle": false,
+    "loads": {
+     "117": 0,
+     "119": 0,
+     "118": 0,
+     "120": 0
+    }
+   }
+  ]
+ }
+}

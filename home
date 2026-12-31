@@ -1,0 +1,20 @@
+#!/bin/zsh
+# ./home        this Mac only
+# ./home lan    also phones and iPads on your Wi-Fi
+# ./home demo   nothing real is touched
+set -e
+cd "${0:A:h}"
+port=${PORT:-$(sed -n 's/^PORT=//p' .env 2>/dev/null)}; port=${port:-8000}
+[[ -d web/node_modules ]] || (cd web && npm install)
+[[ -d web/dist && -z "$(find web/src web/index.html web/public -newer web/dist/index.html 2>/dev/null)" ]] || (cd web && npm run build)
+bind=127.0.0.1
+[[ "$1" == demo ]] && export HOME_SIMULATE=1
+if [[ "$1" == lan ]]; then
+  bind=0.0.0.0
+  uv run python -c "
+from pathlib import Path
+from server.app import Home
+print('\nOn your phone or iPad, open this private link once:\n  http://$(scutil --get LocalHostName).local:$port/?key=' + Home(Path('data'), True, {}).key + '\n')"
+fi
+echo "On this Mac: http://localhost:$port"
+exec uv run uvicorn --factory server.app:create_app --host $bind --port $port --no-proxy-headers --no-access-log
