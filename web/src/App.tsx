@@ -101,7 +101,7 @@ export function App() {
           </section>
 
           <section className="panel lights" aria-label="Lights">
-            {plan && <Plan plan={plan} rooms={state.rooms} shades={working(sources.shades) ? state.shades : []} preview={preview} selected={room.id} onSelect={setSelected} />}
+            {plan && Object.keys(plan.rooms).length > 0 && <Plan plan={plan} rooms={state.rooms} shades={working(sources.shades) ? state.shades : []} preview={preview} selected={room.id} onSelect={setSelected} />}
             <div className="room-panel">
               <header>
                 <h2>{room.name}</h2>

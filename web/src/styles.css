@@ -107,6 +107,7 @@ main {
 .status[data-mode="offline"]::before { background: #c8372d; border-color: #c8372d; border-radius: 2px; }
 
 .lights { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(24px, 3vw, 48px); align-items: start; }
+.lights:not(:has(.plan)) { grid-template-columns: minmax(0, 1fr); }
 .plan { isolation: isolate; display: block; width: 100%; height: auto; user-select: none; -webkit-user-select: none; }
 .floor { fill: var(--floor); } .terrace { fill: var(--terrace); } .walls { fill: var(--wall); }
 .glass { fill: none; stroke: var(--glass); stroke-width: 2.5; }
